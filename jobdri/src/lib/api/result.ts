@@ -17,9 +17,7 @@ export class CreditInsufficientError extends Error {
 
 // 비동기 작업(task) 결과 안에 실패 사유로 실려오는 크레딧 부족 케이스를 판별합니다.
 // (이 경우 HTTP 상태는 200이라 CreditInsufficientError로 잡히지 않습니다.)
-export function isCreditInsufficientMessage(
-  message?: string | null,
-): boolean {
+export function isCreditInsufficientMessage(message?: string | null): boolean {
   return (
     typeof message === "string" &&
     message.includes("크레딧") &&

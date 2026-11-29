@@ -1,0 +1,12 @@
+.next
+out
+build
+node_modules
+public
+pnpm-lock.yaml
+next-env.d.ts
+*.tsbuildinfo
+
+# 생성된 에셋 (Lottie JSON, 폰트 서브셋 CSS)
+src/assets/lottie
+src/styles/pretendard.css

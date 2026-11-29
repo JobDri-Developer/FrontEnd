@@ -7,8 +7,7 @@ export type TextButtonStyle = "primary" | "secondary";
 export type TextButtonIconPosition = "right" | "left" | "null";
 export type HoverType = "textOnly" | "none";
 
-export interface TextButtonProps
-  extends ButtonHTMLAttributes<HTMLButtonElement> {
+export interface TextButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   label?: ReactNode;
   size?: TextButtonSize;
   styleType?: TextButtonStyle;
@@ -84,17 +83,18 @@ export default function TextButton({
   type = "button",
   ...buttonProps
 }: TextButtonProps) {
-  const hasExplicitIcons = leftIconType !== undefined || rightIconType !== undefined;
+  const hasExplicitIcons =
+    leftIconType !== undefined || rightIconType !== undefined;
   const isDisabled = buttonProps.disabled;
   const resolvedLeftIconType =
     leftIconType ??
     (!hasExplicitIcons && iconPosition === "left"
-      ? iconType ?? getDefaultIconType(size, "left")
+      ? (iconType ?? getDefaultIconType(size, "left"))
       : undefined);
   const resolvedRightIconType =
     rightIconType ??
     (!hasExplicitIcons && iconPosition === "right"
-      ? iconType ?? getDefaultIconType(size, "right")
+      ? (iconType ?? getDefaultIconType(size, "right"))
       : undefined);
   const renderIcon = (
     resolvedIconType: IconType | undefined,
@@ -106,7 +106,9 @@ export default function TextButton({
         className={clsx(
           "block aspect-square shrink-0",
           iconSizeStyles[size],
-          isDisabled ? "text-icon-neutral-assistive" : iconColorStyles[styleType],
+          isDisabled
+            ? "text-icon-neutral-assistive"
+            : iconColorStyles[styleType],
           iconClassName,
           resolvedIconClassName,
         )}

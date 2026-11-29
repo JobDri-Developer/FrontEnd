@@ -19,11 +19,7 @@ export type EntrySource = "new" | "resume" | "retry" | "extension";
 export type JdInputMethod = "text" | "image";
 
 export type JdSectionId =
-  | "company_name"
-  | "position"
-  | "duties"
-  | "requirements"
-  | "preferred";
+  "company_name" | "position" | "duties" | "requirements" | "preferred";
 
 export type QuestionAction = "select" | "deselect";
 export type CarouselDirection = "left" | "right";

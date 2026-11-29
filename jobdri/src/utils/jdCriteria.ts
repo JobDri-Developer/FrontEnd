@@ -1,5 +1,4 @@
-const HEADING_PATTERN =
-  String.raw`(?:[A-Z][A-Za-z0-9/&+().-]*|[가-힣]+)(?:\s+[가-힣A-Za-z0-9/&+().-]+){0,4}`;
+const HEADING_PATTERN = String.raw`(?:[A-Z][A-Za-z0-9/&+().-]*|[가-힣]+)(?:\s+[가-힣A-Za-z0-9/&+().-]+){0,4}`;
 
 const ABBREVIATION_PERIOD_PLACEHOLDER = "\uE000";
 const COMMON_ABBREVIATIONS =

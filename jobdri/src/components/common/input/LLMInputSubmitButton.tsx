@@ -4,8 +4,7 @@ import type { ButtonHTMLAttributes } from "react";
 import clsx from "clsx";
 import Icon from "@/components/common/icons/Icon";
 
-export interface LLMInputSubmitButtonProps
-  extends ButtonHTMLAttributes<HTMLButtonElement> {
+export interface LLMInputSubmitButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   iconClassName?: string;
 }
 
