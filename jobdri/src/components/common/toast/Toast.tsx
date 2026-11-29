@@ -40,7 +40,12 @@ export default function Toast({
         className,
       )}
     >
-      <div className={clsx("flex min-w-0 items-center", isTop ? "gap-3" : "gap-[14px]")}>
+      <div
+        className={clsx(
+          "flex min-w-0 items-center",
+          isTop ? "gap-3" : "gap-[14px]",
+        )}
+      >
         {/* 아이콘 영역 */}
         {hasStatusIcon && (
           <ToastStatusIcon

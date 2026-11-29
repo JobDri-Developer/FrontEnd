@@ -169,9 +169,7 @@ function ReviewSummaryCard({
   };
   const isStrengthTab = activeTabId === "strengths";
 
-  const evaluations = isStrengthTab
-    ? data.keyStrengths
-    : data.keyWeaknesses;
+  const evaluations = isStrengthTab ? data.keyStrengths : data.keyWeaknesses;
   const hasSingleEvaluation = evaluations.length === 1;
 
   return (

@@ -114,8 +114,7 @@ const styleInteractionStyles: Record<IconButtonStyle, string> = {
 
 const typeStyles: Record<IconButtonType, string> = {
   transparent: "bg-transparent",
-  fill:
-    "[background:var(--color-bg-contents-assistive)] text-icon-neutral-assistive shadow-card hover:[background:linear-gradient(0deg,var(--color-fill-state-hover-light)_0%,var(--color-fill-state-hover-light)_100%),var(--color-bg-contents-assistive)] active:[background:linear-gradient(0deg,var(--color-fill-state-hover-light)_0%,var(--color-fill-state-hover-light)_100%),var(--color-bg-contents-assistive)]",
+  fill: "[background:var(--color-bg-contents-assistive)] text-icon-neutral-assistive shadow-card hover:[background:linear-gradient(0deg,var(--color-fill-state-hover-light)_0%,var(--color-fill-state-hover-light)_100%),var(--color-bg-contents-assistive)] active:[background:linear-gradient(0deg,var(--color-fill-state-hover-light)_0%,var(--color-fill-state-hover-light)_100%),var(--color-bg-contents-assistive)]",
 };
 
 export default function IconButton({
@@ -165,7 +164,8 @@ export default function IconButton({
               buttonType === "transparent" &&
                 styleInteractionStyles[resolvedStyleType],
               typeStyles[buttonType],
-              buttonType === "transparent" && styleColorStyles[resolvedStyleType],
+              buttonType === "transparent" &&
+                styleColorStyles[resolvedStyleType],
             ),
         className,
       )}

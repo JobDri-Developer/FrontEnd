@@ -42,13 +42,7 @@ export interface JobPostingGenerated {
 }
 
 export type JobPostingProfileColor =
-  | "DEFAULT"
-  | "RED"
-  | "ORANGE"
-  | "GREEN"
-  | "LIGHTBLUE"
-  | "BLUE"
-  | "PINK";
+  "DEFAULT" | "RED" | "ORANGE" | "GREEN" | "LIGHTBLUE" | "BLUE" | "PINK";
 
 export interface SavedJobPosting {
   jobPostingId: number;

@@ -9,11 +9,7 @@ import { InputTextAreaAutoGrowS } from "./InputTextAreaAutoGrowS";
 
 export type JDInputState = "default" | "tapped";
 export type JDInputType =
-  | "company"
-  | "role"
-  | "task"
-  | "qualification"
-  | "prefer";
+  "company" | "role" | "task" | "qualification" | "prefer";
 
 const jdInputTypeConfig: Record<
   JDInputType,
@@ -53,11 +49,7 @@ const jdInputTypeConfig: Record<
 function getJDInputListItems(value: string) {
   return normalizeJdLineBreaks(value)
     .split("\n")
-    .map((item) =>
-      item
-        .trim()
-        .replace(/^[-–—*•●◦▪▫■□◆◇▶▷▸▹‣⁃·ㆍ]\s*/, ""),
-    )
+    .map((item) => item.trim().replace(/^[-–—*•●◦▪▫■□◆◇▶▷▸▹‣⁃·ㆍ]\s*/, ""))
     .filter(Boolean);
 }
 
@@ -99,7 +91,9 @@ function JDInputDisplayValue({
       <span
         className={clsx(
           "self-stretch whitespace-pre-line text-sub14-med [font-feature-settings:'liga'_off,'clig'_off]",
-          hasValue ? "text-text-neutral-description" : "text-text-neutral-caption",
+          hasValue
+            ? "text-text-neutral-description"
+            : "text-text-neutral-caption",
         )}
       >
         {hasValue ? value : placeholder}
@@ -244,9 +238,7 @@ export function JDInput({
       ) : (
         <div className="flex flex-1 items-start gap-5 self-stretch">
           <JDInputDisplayValue
-            alwaysShowAsList={
-              type === "qualification" || type === "prefer"
-            }
+            alwaysShowAsList={type === "qualification" || type === "prefer"}
             hasValue={hasValue}
             placeholder={placeholder}
             value={resolvedValue}

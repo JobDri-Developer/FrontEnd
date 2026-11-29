@@ -3,8 +3,7 @@
 import type { ButtonHTMLAttributes } from "react";
 import clsx from "clsx";
 
-export interface SelectListItemProps
-  extends ButtonHTMLAttributes<HTMLButtonElement> {
+export interface SelectListItemProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   label: string;
   selected?: boolean;
   showDivider?: boolean;
@@ -22,9 +21,7 @@ export function SelectListItem({
   ...buttonProps
 }: SelectListItemProps) {
   return (
-    <div
-      className={clsx("flex w-[112px] flex-col items-start", itemClassName)}
-    >
+    <div className={clsx("flex w-[112px] flex-col items-start", itemClassName)}>
       <button
         type="button"
         aria-selected={buttonProps.role === "option" ? selected : undefined}
