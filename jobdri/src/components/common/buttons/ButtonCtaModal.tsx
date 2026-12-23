@@ -3,9 +3,7 @@ import Icon, { type IconType } from "@/components/common/icons/Icon";
 import Button, { type ButtonStyle } from "./Button";
 
 type ButtonCtaModalStack =
-  | "stack1_horizontal"
-  | "stack2_horizontal"
-  | "stack3_vertical";
+  "stack1_horizontal" | "stack2_horizontal" | "stack3_vertical";
 
 interface ButtonCtaModalProps {
   label?: string;

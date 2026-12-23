@@ -24,7 +24,8 @@ export default function IconOnlyButton({
   size = "default",
   ...buttonProps
 }: IconOnlyButtonProps) {
-  const resolvedIconType = iconType ?? (size === "small" ? "CLOSE_S" : "CLOSE_M");
+  const resolvedIconType =
+    iconType ?? (size === "small" ? "CLOSE_S" : "CLOSE_M");
 
   return (
     <button

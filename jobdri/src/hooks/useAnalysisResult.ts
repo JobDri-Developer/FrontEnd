@@ -28,10 +28,7 @@ export const useAnalysisResult = (
           signal,
         );
 
-        if (
-          result.mockApplyId > 0 &&
-          result.mockApplyId !== mockApplyId
-        ) {
+        if (result.mockApplyId > 0 && result.mockApplyId !== mockApplyId) {
           throw new Error(
             "요청한 지원서와 분석 결과 정보가 일치하지 않습니다.",
           );

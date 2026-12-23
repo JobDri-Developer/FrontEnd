@@ -26,12 +26,13 @@ export function useLnbScrollMetrics<T extends HTMLElement = HTMLDivElement>(
 ) {
   const scrollAreaRef = useRef<T>(null);
   const trackPadding = options?.trackPadding ?? lnbScrollbarPadding;
-  const [scrollbarMetrics, setScrollbarMetrics] =
-    useState<LnbScrollbarMetrics>({
+  const [scrollbarMetrics, setScrollbarMetrics] = useState<LnbScrollbarMetrics>(
+    {
       isScrollable: false,
       thumbHeight: 0,
       thumbTop: 0,
-    });
+    },
+  );
   const updateScrollbarMetrics = useCallback(() => {
     const scrollAreaElement = scrollAreaRef.current;
 

@@ -28,9 +28,7 @@ function getRingGradient(progressDegrees: number, isWarning: boolean) {
   const startColor = isWarning
     ? "var(--color-red-400)"
     : "var(--color-blue-400)";
-  const endColor = isWarning
-    ? "var(--color-red-600)"
-    : "var(--color-blue-700)";
+  const endColor = isWarning ? "var(--color-red-600)" : "var(--color-blue-700)";
   const trackColor = "var(--color-fill-quaternary-assistive)";
 
   if (safeProgressDegrees === 0) {
@@ -86,9 +84,7 @@ export default function ScoreCircle({
     ringWidth: sizeStyle.ringWidth,
   });
 
-  const capColor = isWarning
-    ? "var(--color-red-600)"
-    : "var(--color-blue-700)";
+  const capColor = isWarning ? "var(--color-red-600)" : "var(--color-blue-700)";
   const startCapColor = isWarning
     ? "var(--color-red-400)"
     : "var(--color-blue-400)";

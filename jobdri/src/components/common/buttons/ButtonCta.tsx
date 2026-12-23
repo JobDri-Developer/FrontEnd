@@ -2,10 +2,7 @@ import clsx from "clsx";
 import Button from "./Button";
 
 type ButtonCtaVariant =
-  | "gradient_white"
-  | "gradient_dark"
-  | "empty_white"
-  | "empty_dark";
+  "gradient_white" | "gradient_dark" | "empty_white" | "empty_dark";
 
 interface ButtonCtaProps {
   label?: string;

@@ -32,9 +32,7 @@ export default function OAuthRedirectClient() {
       );
       track("login_completed", { login_method: "google" });
       router.replace(
-        shouldShowDesktopRequiredPage()
-          ? ROUTES.DESKTOP_REQUIRED
-          : ROUTES.HOME,
+        shouldShowDesktopRequiredPage() ? ROUTES.DESKTOP_REQUIRED : ROUTES.HOME,
       );
       return;
     }

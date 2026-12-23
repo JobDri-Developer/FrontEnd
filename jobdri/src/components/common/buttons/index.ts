@@ -24,7 +24,4 @@ export type {
   TextButtonSize,
   TextButtonStyle,
 } from "./TextButton";
-export type {
-  TextOnlyButtonSize,
-  TextOnlyButtonStyle,
-} from "./TextOnlyButton";
+export type { TextOnlyButtonSize, TextOnlyButtonStyle } from "./TextOnlyButton";

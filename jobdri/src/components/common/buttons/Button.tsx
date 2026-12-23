@@ -4,11 +4,7 @@ import Icon, { type IconType } from "@/components/common/icons/Icon";
 
 export type ButtonSize = "large" | "medium" | "small" | "xsmall";
 export type ButtonStyle =
-  | "primary"
-  | "secondary"
-  | "tertiary"
-  | "quaternary"
-  | "error";
+  "primary" | "secondary" | "tertiary" | "quaternary" | "error";
 export type ButtonIconPosition = "left" | "right";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {

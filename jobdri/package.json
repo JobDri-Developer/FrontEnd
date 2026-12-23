@@ -9,7 +9,9 @@
     "start": "next start",
     "lint": "eslint",
     "preinstall": "npx only-allow pnpm",
-    "prepare": "husky"
+    "prepare": "cd .. && husky jobdri/.husky",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
@@ -31,6 +33,8 @@
     "zustand": "^5.0.14"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
@@ -40,6 +44,7 @@
     "eslint-config-next": "16.2.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.8",
+    "prettier": "^3.10.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

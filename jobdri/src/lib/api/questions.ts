@@ -31,10 +31,7 @@ function mapQuestionItems(
     const questionId = question.questionId ?? question.id;
 
     return {
-      id:
-        questionId !== undefined
-          ? String(questionId)
-          : `question-${index}`,
+      id: questionId !== undefined ? String(questionId) : `question-${index}`,
       questionId,
       question: question.content,
       maxLength: question.charLimit,

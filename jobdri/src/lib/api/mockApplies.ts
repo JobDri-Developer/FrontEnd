@@ -11,10 +11,7 @@ import type {
 
 export type JobPostingApplyType = "MOCK" | "ACTUAL";
 export type MockApplyProgressStatus =
-  | "APPLICATION_CREATED"
-  | "QUESTION_SELECT"
-  | "ANSWER_WRITE"
-  | "COMPLETED";
+  "APPLICATION_CREATED" | "QUESTION_SELECT" | "ANSWER_WRITE" | "COMPLETED";
 
 export interface MockApplyFromJobPosting {
   jobPostingId: number;

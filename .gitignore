@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# pnpm store (루트에서 pnpm 실행 시 생성)
+.pnpm-store/
+
+# editor
+.idea/
