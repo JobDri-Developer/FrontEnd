@@ -287,6 +287,14 @@ export function getStoredAccessToken() {
   return window.localStorage.getItem(AUTH_STORAGE_KEYS.accessToken);
 }
 
+export function getStoredRefreshToken() {
+  if (typeof window === "undefined") {
+    return null;
+  }
+
+  return window.localStorage.getItem(AUTH_STORAGE_KEYS.refreshToken);
+}
+
 export interface AnalyticsIdentity {
   userId: number;
   role: string | null;

@@ -423,7 +423,7 @@ export async function fetchJobPostingIngestStatus(taskId: string) {
 
 function delay(ms: number) {
   return new Promise((resolve) => {
-    window.setTimeout(resolve, ms);
+    globalThis.setTimeout(resolve, ms);
   });
 }
 

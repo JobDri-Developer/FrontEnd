@@ -18,7 +18,9 @@ import type { ToastVariant } from "@/components/common/toast/Toast";
 import {
   AUTH_STORAGE_KEYS,
   clearAuthTokens,
+  getStoredAccessToken,
   getStoredAuthEmail,
+  getStoredRefreshToken,
   requestLogout,
 } from "@/lib/auth";
 import { getResumePath } from "@/components/home/applicationHomeUtils";
@@ -269,8 +271,8 @@ export default function Lnb({
   };
 
   const handleLogout = async () => {
-    const accessToken = localStorage.getItem(AUTH_STORAGE_KEYS.accessToken);
-    const refreshToken = localStorage.getItem(AUTH_STORAGE_KEYS.refreshToken);
+    const accessToken = getStoredAccessToken();
+    const refreshToken = getStoredRefreshToken();
 
     if (accessToken && refreshToken) {
       try {
