@@ -28,6 +28,7 @@ import IC_GOOD_16 from "@/assets/ic_Good_16.svg";
 import IC_ADD from "@/assets/ic_Add.svg";
 import IC_ADD_S from "@/assets/ic_Add_S.svg";
 import IC_TRASH from "@/assets/ic_Trash.svg";
+import IC_TRASH_16 from "@/assets/ic_Trash_16.svg";
 import IC_WARN from "@/assets/ic_Warning.svg";
 import IC_WARN_16 from "@/assets/ic_Warning_16.svg";
 import IC_WARN_24 from "@/assets/ic_Warning_24.svg";
@@ -79,6 +80,7 @@ import IC_INFO from "@/assets/ic_Info.svg";
 import IC_REVIEW_20 from "@/assets/ic_Review_20.svg";
 import IC_SCORE_20 from "@/assets/ic_Score_20.svg";
 import IC_EMPTY from "@/assets/ic_Empty.svg";
+import IC_CALENDAR_16 from "@/assets/ic_Calendar_16.svg";
 
 const iconMap = {
   EX_L: IC_EX_L,
@@ -113,6 +115,7 @@ const iconMap = {
   ADD: IC_ADD,
   ADD_S: IC_ADD_S,
   TRASH: IC_TRASH,
+  TRASH_16: IC_TRASH_16,
   WARN: IC_WARN,
   WARN_16: IC_WARN_16,
   WARN_24: IC_WARN_24,
@@ -165,6 +168,7 @@ const iconMap = {
   REVIEW_20: IC_REVIEW_20,
   SCORE_20: IC_SCORE_20,
   EMPTY: IC_EMPTY,
+  CALENDAR_16: IC_CALENDAR_16,
 } as const;
 
 export type IconType = keyof typeof iconMap;
